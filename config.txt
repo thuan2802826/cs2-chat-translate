@@ -1,12 +1,13 @@
-# Cấu hình CS2 Live Translate — để file này cạnh file exe.
-# Dòng bắt đầu bằng # là ghi chú, app bỏ qua.
+# CS2 Chat Translate - cấu hình dịch chat chữ
 
-# Tên trong game của anh, để app bỏ qua tin nhắn của chính anh.
-# Ví dụ: own_name=Thuan
+# Tên trong game của anh, để bỏ qua tin của chính anh.
 own_name=
 
-# Ngôn ngữ dịch chat tới: vi = tiếng Việt, en = tiếng Anh, zh = tiếng Trung.
+# Ngôn ngữ dịch chat đến: vi = tiếng Việt, en = tiếng Anh, zh = tiếng Trung.
 target_lang=vi
+
+# Model Gemini dịch chat (key free dùng được).
+gemini_model=gemini-3.5-flash-lite
 
 # Số tin chat gần nhất hiện trong khung dịch chat (1-10).
 chat_lines=6
@@ -31,12 +32,6 @@ inplace_key=f9
 # Đang chơi muốn đổi nhanh thì mở ô gõ nhanh Ctrl+Shift+T bấm Tab.
 inplace_lang=en
 
-# Model Gemini dịch chat (key free dùng được).
-gemini_model=gemini-3.5-flash-lite
-
-# Model Gemini dịch giọng trực tiếp (đổi ở đây, không cần build lại).
-voice_model=gemini-4-live-translate
-
 # Gõ nhanh dịch để gửi: bấm Ctrl+Shift+T, gõ tiếng Việt, Tab đổi Anh/Trung,
 # F2 đổi All/Team, Enter dịch, Esc đóng.
 # send_mode=clipboard: dịch xong copy, anh vào chat CS2 dán Ctrl+V (mặc định, an toàn nhất).
@@ -49,11 +44,3 @@ send_mode=clipboard
 # Phím mở chat trong CS2 cho send_mode=auto (mặc định game: y=all, u=team).
 chat_key_all=y
 chat_key_team=u
-
-# Dịch giọng trong game: đồng đội nói tiếng Nga/Trung/Anh... hiện phụ đề
-# Việt/Anh/Trung+pinyin. game_voice=0 để tắt, chỉ dịch mic của anh.
-game_voice=1
-
-# Đường dẫn console.log nếu app tự tìm không thấy (thường không cần).
-# Ví dụ: cs2_log=D:\SteamLibrary\steamapps\common\Counter-Strike Global Offensive\game\csgo\console.log
-# cs2_log=
